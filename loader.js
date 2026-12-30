@@ -1,20 +1,13 @@
 async function startLocalCocos() {
   await window.drinkProjectReady;
   const container = document.getElementById("Cocos2dGameContainer"), canvas = document.getElementById("GameCanvas");
-  container.style.width = innerWidth + "px";
-  container.style.height = innerHeight + "px";
-  canvas.width = innerWidth;
-  canvas.height = innerHeight;
-  canvas.style.width = innerWidth + "px";
-  canvas.style.height = innerHeight + "px";
-  window.addEventListener("resize", () => {
-    container.style.width = innerWidth + "px";
-    container.style.height = innerHeight + "px";
-    if (window.cc?.view) {
-      window.cc.view.setFrameSize(innerWidth, innerHeight);
-      window.cc.view._resizeEvent();
-    }
-  });
+  const size = window.cakePortraitViewport;
+  container.style.width = size.width + "px";
+  container.style.height = size.height + "px";
+  canvas.width = size.width;
+  canvas.height = size.height;
+  canvas.style.width = size.width + "px";
+  canvas.style.height = size.height + "px";
   window.super_eval = (name) => {
     const source = window.__res[name];
     if (source) {
@@ -28,6 +21,11 @@ async function startLocalCocos() {
   const manifest = await response.json();
   window.__res = {};
   await Promise.all(Object.entries(manifest).map(async ([key, entry]) => {
+    if (entry.kind === "inline") {
+      if (typeof entry.data !== "string" || !/^data:(audio|video)\//.test(entry.data)) throw Error("Invalid inline media " + key);
+      window.__res[key] = entry.data;
+      return;
+    }
     const file = await fetch("./" + entry.file);
     if (!file.ok) throw Error("Missing local resource " + entry.file);
     if (entry.kind === "binary") {
@@ -53,5 +51,6 @@ async function startLocalCocos() {
   });
   window.oasjidx = 0;
   window.super_boot_engine();
+  window.dispatchEvent(new Event("cake:engine-ready"));
 }
 void startLocalCocos().catch(console.error);

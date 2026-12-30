@@ -1,7 +1,7 @@
 window.oasjidx = 23;
 window.boot = function() {
   if (window.super_html_channel && window.super_html_channel == "applovin") {
-    console.log("%c start mark LOADING", "background: #d23ee9;padding: 1px;border-radius: 2px 0 0 2px;color: #fff;");
+    console.log("Loading native scene");
     window.ALPlayableAnalytics && window.ALPlayableAnalytics.trackEvent("LOADING");
     window.showMarkMsg && window.showMarkMsg("LOADING");
   }
@@ -13,22 +13,23 @@ window.boot = function() {
   var MAIN = cc.AssetManager.BuiltinBundleName.MAIN;
   function setLoadingDisplay() {
     var splash = document.getElementById("splash");
-    var progressBar = splash.querySelector(".progress-bar span");
+    var progressBar = document.getElementById("cake-load-progress");
     onProgress = function(finish, total) {
-      var percent = 100 * finish / total;
+      var percent = Math.min(100, Math.max(0, Math.round(total ? 100 * finish / total : 0)));
       if (progressBar) {
-        progressBar.style.width = percent.toFixed(2) + "%";
+        progressBar.textContent = percent + "%";
+        progressBar.setAttribute("aria-valuenow", String(percent));
       }
     };
-    splash.style.display = "block";
-    progressBar.style.width = "0%";
+    splash.style.display = "grid";
+    if (progressBar) progressBar.textContent = "0%";
     cc.director.once(cc.Director.EVENT_AFTER_SCENE_LAUNCH, function() {
       splash.style.display = "none";
     });
   }
   var onStart = function() {
     cc.view.enableRetina(true);
-    cc.view.resizeWithBrowserSize(true);
+    cc.view.resizeWithBrowserSize(false);
     if (cc.sys.isBrowser) {
       setLoadingDisplay();
     }
@@ -38,15 +39,7 @@ window.boot = function() {
       } else if (settings.orientation === "portrait") {
         cc.view.setOrientation(cc.macro.ORIENTATION_PORTRAIT);
       }
-      cc.view.enableAutoFullScreen([
-        cc.sys.BROWSER_TYPE_BAIDU,
-        cc.sys.BROWSER_TYPE_BAIDU_APP,
-        cc.sys.BROWSER_TYPE_WECHAT,
-        cc.sys.BROWSER_TYPE_MOBILE_QQ,
-        cc.sys.BROWSER_TYPE_MIUI,
-        cc.sys.BROWSER_TYPE_HUAWEI,
-        cc.sys.BROWSER_TYPE_UC
-      ].indexOf(cc.sys.browserType) < 0);
+      cc.view.enableAutoFullScreen(false);
     }
     if (cc.sys.isBrowser && cc.sys.os === cc.sys.OS_ANDROID) {
       cc.assetManager.downloader.maxConcurrency = 2;

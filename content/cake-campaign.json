@@ -1,0 +1,7567 @@
+{
+  "version": 1,
+  "revision": "cake-puzzle-stages-v5",
+  "tiers": [
+    {
+      "tier": 0,
+      "name": "Vanilla Bite",
+      "tip": 0,
+      "mergeBonus": 0
+    },
+    {
+      "tier": 1,
+      "name": "Cocoa Square",
+      "tip": 50,
+      "mergeBonus": 0
+    },
+    {
+      "tier": 2,
+      "name": "Lemon Slice",
+      "tip": 80,
+      "mergeBonus": 0
+    },
+    {
+      "tier": 3,
+      "name": "Berry Cupcake",
+      "tip": 120,
+      "mergeBonus": 0
+    },
+    {
+      "tier": 4,
+      "name": "Mint Roll",
+      "tip": 180,
+      "mergeBonus": 0
+    },
+    {
+      "tier": 5,
+      "name": "Peach Dome",
+      "tip": 250,
+      "mergeBonus": 0
+    },
+    {
+      "tier": 6,
+      "name": "Cherry Gateau",
+      "tip": 350,
+      "mergeBonus": 300
+    },
+    {
+      "tier": 7,
+      "name": "Blueberry Crown",
+      "tip": 500,
+      "mergeBonus": 500
+    },
+    {
+      "tier": 8,
+      "name": "Rose Tower",
+      "tip": 550,
+      "mergeBonus": 500
+    },
+    {
+      "tier": 9,
+      "name": "Star Wedding Cake",
+      "tip": 600,
+      "mergeBonus": 500
+    }
+  ],
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Buttercup Beach",
+      "host": "Pip, the ferry baker",
+      "story": "Reopen the beach cart before the morning ferry.",
+      "decoration": "Striped awning",
+      "hint": "Keep the opening pair together."
+    },
+    {
+      "id": 2,
+      "name": "Citrus Quay",
+      "host": "Lulu, the fruit grower",
+      "story": "Pack a picnic for the departing sailboats.",
+      "decoration": "Lemon lanterns",
+      "hint": "Read the preview and leave room for a returning flavor."
+    },
+    {
+      "id": 3,
+      "name": "Berry Orchard",
+      "host": "Bram, the jam maker",
+      "story": "Set the long table for the harvest lunch.",
+      "decoration": "Berry bunting",
+      "hint": "Store a half cake while building its partner."
+    },
+    {
+      "id": 4,
+      "name": "Cocoa Heights",
+      "host": "Nia, the mountain guide",
+      "story": "Serve the last cable car before the evening concert.",
+      "decoration": "Copper bell",
+      "hint": "Build high tiers across two working lanes."
+    },
+    {
+      "id": 5,
+      "name": "Starlight Pier",
+      "host": "Pip, Lulu, Bram and Nia",
+      "story": "Bring the bakers together for the closing festival.",
+      "decoration": "Star canopy",
+      "hint": "Plan the whole ticket queue and protect space for large cakes."
+    }
+  ],
+  "stages": [
+    {
+      "id": "cake-01",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 150,
+      "puzzle": {
+        "stage": 1,
+        "level": 1,
+        "withinStage": 1,
+        "mechanic": "batch",
+        "name": "Clear the Tray",
+        "hint": "Aim the bottom cake upward. Match two Vanilla Bites.",
+        "initial": [],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "any"
+        ],
+        "rewardCoins": 100
+      }
+    },
+    {
+      "id": "cake-02",
+      "destination": 1,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 1,
+      "recipeCoins": 180,
+      "puzzle": {
+        "stage": 1,
+        "level": 2,
+        "withinStage": 2,
+        "mechanic": "batch",
+        "name": "Clear the Tray",
+        "hint": "Match the cake already on the tray.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": 0,
+            "y": 45,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0,
+          "clear": 1
+        },
+        "shots": 1,
+        "reserve": false,
+        "zones": [
+          "any"
+        ],
+        "rewardCoins": 100
+      }
+    },
+    {
+      "id": "cake-03",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 230,
+      "puzzle": {
+        "stage": 1,
+        "level": 3,
+        "withinStage": 3,
+        "mechanic": "batch",
+        "name": "Clear the Tray",
+        "hint": "Clear both waiting cakes.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": -110,
+            "y": 45,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 110,
+            "y": 65,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0,
+          "clear": 2
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 100
+      }
+    },
+    {
+      "id": "cake-04",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 230,
+      "puzzle": {
+        "stage": 1,
+        "level": 4,
+        "withinStage": 4,
+        "mechanic": "batch",
+        "name": "Clear the Tray",
+        "hint": "Follow the ticket. Clear both cakes.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": -120,
+            "y": 45,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 120,
+            "y": 55,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0,
+          "clear": 2
+        },
+        "shots": 2,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 100
+      }
+    },
+    {
+      "id": "cake-05",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 280,
+      "puzzle": {
+        "stage": 1,
+        "level": 5,
+        "withinStage": 5,
+        "mechanic": "batch",
+        "name": "Clear the Tray",
+        "hint": "Build a cocoa partner beside the cocoa cake. Save the last vanilla pair.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": -135,
+            "y": 65,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 135,
+            "y": 65,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 0,
+            "y": -80,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0,
+          "clear": 3
+        },
+        "shots": 4,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 100
+      }
+    },
+    {
+      "id": "cake-06",
+      "destination": 1,
+      "spawnSequence": [
+        1,
+        1,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 310,
+      "puzzle": {
+        "stage": 1,
+        "level": 6,
+        "withinStage": 6,
+        "mechanic": "batch",
+        "name": "Clear the Tray",
+        "hint": "Match the cocoa pairs, then the vanilla pair.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": -130,
+            "y": 60,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 130,
+            "y": 60,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 0,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0,
+          "clear": 3
+        },
+        "shots": 3,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 100
+      }
+    },
+    {
+      "id": "cake-07",
+      "destination": 1,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 1,
+      "recipeCoins": 300,
+      "puzzle": {
+        "stage": 1,
+        "level": 7,
+        "withinStage": 7,
+        "mechanic": "batch",
+        "name": "Clear the Tray",
+        "hint": "Merge beside the ice, then use the thawed cake.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": 0,
+            "y": 130,
+            "status": "ice",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 0,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0,
+          "clear": 2
+        },
+        "shots": 1,
+        "reserve": true,
+        "zones": [
+          "any"
+        ],
+        "rewardCoins": 100
+      }
+    },
+    {
+      "id": "cake-08",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 300,
+      "puzzle": {
+        "stage": 1,
+        "level": 8,
+        "withinStage": 8,
+        "mechanic": "batch",
+        "name": "Clear the Tray",
+        "hint": "Thaw the left cake before serving the right.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": -100,
+            "y": 130,
+            "status": "ice",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -125,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 45,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0,
+          "clear": 3
+        },
+        "shots": 2,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 100
+      }
+    },
+    {
+      "id": "cake-09",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        0,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 380,
+      "puzzle": {
+        "stage": 1,
+        "level": 9,
+        "withinStage": 9,
+        "mechanic": "batch",
+        "name": "Clear the Tray",
+        "hint": "Thaw, then clear the cakes in ticket order.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": -104,
+            "y": 130,
+            "status": "ice",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 130,
+            "y": 60,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 0,
+            "y": -90,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0,
+          "clear": 4
+        },
+        "shots": 3,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 100
+      }
+    },
+    {
+      "id": "cake-10",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        0,
+        2
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 420,
+      "puzzle": {
+        "stage": 1,
+        "level": 10,
+        "withinStage": 10,
+        "mechanic": "batch",
+        "name": "Clear the Tray",
+        "hint": "Save the later cake. Thaw and clear both sides.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": -108,
+            "y": 130,
+            "status": "ice",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -135,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 108,
+            "y": 130,
+            "status": "ice",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 2,
+            "x": 0,
+            "y": -90,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 2,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0,
+          "clear": 5
+        },
+        "shots": 3,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 100
+      }
+    },
+    {
+      "id": "cake-11",
+      "destination": 1,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 1,
+      "recipeCoins": 300,
+      "puzzle": {
+        "stage": 2,
+        "level": 11,
+        "withinStage": 1,
+        "mechanic": "ice",
+        "name": "Frozen Cakes",
+        "hint": "Merge beside ice to thaw the cake inside.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": 0,
+            "y": 125,
+            "status": "ice",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 0,
+            "y": 10,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 1,
+        "reserve": false,
+        "zones": [
+          "any"
+        ],
+        "rewardCoins": 200
+      }
+    },
+    {
+      "id": "cake-12",
+      "destination": 1,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 1,
+      "recipeCoins": 300,
+      "puzzle": {
+        "stage": 2,
+        "level": 12,
+        "withinStage": 2,
+        "mechanic": "ice",
+        "name": "Frozen Cakes",
+        "hint": "Merge beside ice to thaw the cake inside.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": 58.5,
+            "y": 140,
+            "status": "ice",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 90,
+            "y": 25,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 1,
+        "reserve": false,
+        "zones": [
+          "any"
+        ],
+        "rewardCoins": 200
+      }
+    },
+    {
+      "id": "cake-13",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 440,
+      "puzzle": {
+        "stage": 2,
+        "level": 13,
+        "withinStage": 3,
+        "mechanic": "ice",
+        "name": "Frozen Cakes",
+        "hint": "Choose the pair beside the coating before making the later order.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": -91,
+            "y": 130,
+            "status": "ice",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": 25,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 200
+      }
+    },
+    {
+      "id": "cake-14",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 440,
+      "puzzle": {
+        "stage": 2,
+        "level": 14,
+        "withinStage": 4,
+        "mechanic": "ice",
+        "name": "Frozen Cakes",
+        "hint": "Choose the pair beside the coating before making the later order.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": 91,
+            "y": 130,
+            "status": "ice",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -135,
+            "y": 45,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 200
+      }
+    },
+    {
+      "id": "cake-15",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        1,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 440,
+      "puzzle": {
+        "stage": 2,
+        "level": 15,
+        "withinStage": 5,
+        "mechanic": "ice",
+        "name": "Frozen Cakes",
+        "hint": "Choose the pair beside the coating before making the later order.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -91,
+            "y": 130,
+            "status": "ice",
+            "layers": 2,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": 25,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 200
+      }
+    },
+    {
+      "id": "cake-16",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        1,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 560,
+      "puzzle": {
+        "stage": 2,
+        "level": 16,
+        "withinStage": 6,
+        "mechanic": "ice",
+        "name": "Frozen Cakes",
+        "hint": "Choose the pair beside the coating before making the later order.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": 91,
+            "y": 130,
+            "status": "ice",
+            "layers": 2,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -135,
+            "y": 45,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 200
+      }
+    },
+    {
+      "id": "cake-17",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 560,
+      "puzzle": {
+        "stage": 2,
+        "level": 17,
+        "withinStage": 7,
+        "mechanic": "ice",
+        "name": "Frozen Cakes",
+        "hint": "Plan the later orders. Keep their ingredients while opening the coating.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -91,
+            "y": 130,
+            "status": "ice",
+            "layers": 2,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 135,
+            "y": 110,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 200
+      }
+    },
+    {
+      "id": "cake-18",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 560,
+      "puzzle": {
+        "stage": 2,
+        "level": 18,
+        "withinStage": 8,
+        "mechanic": "ice",
+        "name": "Frozen Cakes",
+        "hint": "Plan the later orders. Keep their ingredients while opening the coating.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": 91,
+            "y": 130,
+            "status": "ice",
+            "layers": 2,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -135,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -135,
+            "y": 110,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 200
+      }
+    },
+    {
+      "id": "cake-19",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 5,
+      "recipeCoins": 560,
+      "puzzle": {
+        "stage": 2,
+        "level": 19,
+        "withinStage": 9,
+        "mechanic": "ice",
+        "name": "Frozen Cakes",
+        "hint": "Plan the later orders. Keep their ingredients while opening the coating.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": -91,
+            "y": 130,
+            "status": "ice",
+            "layers": 3,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 135,
+            "y": 110,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 5,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 200
+      }
+    },
+    {
+      "id": "cake-20",
+      "destination": 1,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 5,
+      "recipeCoins": 680,
+      "puzzle": {
+        "stage": 2,
+        "level": 20,
+        "withinStage": 10,
+        "mechanic": "ice",
+        "name": "Frozen Cakes",
+        "hint": "Plan the later orders. Keep their ingredients while opening the coating.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": 91,
+            "y": 130,
+            "status": "ice",
+            "layers": 3,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -135,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -135,
+            "y": 110,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 5,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 200
+      }
+    },
+    {
+      "id": "cake-21",
+      "destination": 2,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 1,
+      "recipeCoins": 550,
+      "puzzle": {
+        "stage": 3,
+        "level": 21,
+        "withinStage": 1,
+        "mechanic": "shell",
+        "name": "Chocolate Shells",
+        "hint": "Nearby merges crack the chocolate shell.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": 0,
+            "y": 125,
+            "status": "shell",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 0,
+            "y": 10,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 1,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 1,
+        "reserve": false,
+        "zones": [
+          "any"
+        ],
+        "rewardCoins": 400
+      }
+    },
+    {
+      "id": "cake-22",
+      "destination": 2,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 1,
+      "recipeCoins": 480,
+      "puzzle": {
+        "stage": 3,
+        "level": 22,
+        "withinStage": 2,
+        "mechanic": "shell",
+        "name": "Chocolate Shells",
+        "hint": "Nearby merges crack the chocolate shell.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": 58.5,
+            "y": 140,
+            "status": "shell",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 90,
+            "y": 25,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 1,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 1,
+        "reserve": false,
+        "zones": [
+          "any"
+        ],
+        "rewardCoins": 400
+      }
+    },
+    {
+      "id": "cake-23",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 1080,
+      "puzzle": {
+        "stage": 3,
+        "level": 23,
+        "withinStage": 3,
+        "mechanic": "shell",
+        "name": "Chocolate Shells",
+        "hint": "Choose the pair beside the coating before making the later order.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": -91,
+            "y": 130,
+            "status": "shell",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": 25,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 1,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 400
+      }
+    },
+    {
+      "id": "cake-24",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 1420,
+      "puzzle": {
+        "stage": 3,
+        "level": 24,
+        "withinStage": 4,
+        "mechanic": "shell",
+        "name": "Chocolate Shells",
+        "hint": "Choose the pair beside the coating before making the later order.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": 91,
+            "y": 130,
+            "status": "shell",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -135,
+            "y": 45,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 1,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 400
+      }
+    },
+    {
+      "id": "cake-25",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        1,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 1080,
+      "puzzle": {
+        "stage": 3,
+        "level": 25,
+        "withinStage": 5,
+        "mechanic": "shell",
+        "name": "Chocolate Shells",
+        "hint": "Choose the pair beside the coating before making the later order.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -91,
+            "y": 130,
+            "status": "shell",
+            "layers": 2,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": 25,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 1,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 400
+      }
+    },
+    {
+      "id": "cake-26",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        1,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 1200,
+      "puzzle": {
+        "stage": 3,
+        "level": 26,
+        "withinStage": 6,
+        "mechanic": "shell",
+        "name": "Chocolate Shells",
+        "hint": "Choose the pair beside the coating before making the later order.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": 91,
+            "y": 130,
+            "status": "shell",
+            "layers": 2,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -135,
+            "y": 45,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 1,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 400
+      }
+    },
+    {
+      "id": "cake-27",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 1900,
+      "puzzle": {
+        "stage": 3,
+        "level": 27,
+        "withinStage": 7,
+        "mechanic": "shell",
+        "name": "Chocolate Shells",
+        "hint": "Plan the later orders. Keep their ingredients while opening the coating.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -91,
+            "y": 130,
+            "status": "shell",
+            "layers": 2,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 135,
+            "y": 110,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 1,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 400
+      }
+    },
+    {
+      "id": "cake-28",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 2130,
+      "puzzle": {
+        "stage": 3,
+        "level": 28,
+        "withinStage": 8,
+        "mechanic": "shell",
+        "name": "Chocolate Shells",
+        "hint": "Plan the later orders. Keep their ingredients while opening the coating.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": 91,
+            "y": 130,
+            "status": "shell",
+            "layers": 2,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -135,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -135,
+            "y": 110,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 1,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 400
+      }
+    },
+    {
+      "id": "cake-29",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 5,
+      "recipeCoins": 2200,
+      "puzzle": {
+        "stage": 3,
+        "level": 29,
+        "withinStage": 9,
+        "mechanic": "shell",
+        "name": "Chocolate Shells",
+        "hint": "Plan the later orders. Keep their ingredients while opening the coating.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": -91,
+            "y": 130,
+            "status": "shell",
+            "layers": 3,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 135,
+            "y": 110,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 1,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 5,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 400
+      }
+    },
+    {
+      "id": "cake-30",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 5,
+      "recipeCoins": 3150,
+      "puzzle": {
+        "stage": 3,
+        "level": 30,
+        "withinStage": 10,
+        "mechanic": "shell",
+        "name": "Chocolate Shells",
+        "hint": "Plan the later orders. Keep their ingredients while opening the coating.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": 91,
+            "y": 130,
+            "status": "shell",
+            "layers": 3,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -135,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -135,
+            "y": 110,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 1,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 5,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 400
+      }
+    },
+    {
+      "id": "cake-31",
+      "destination": 2,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 1,
+      "recipeCoins": 2500,
+      "puzzle": {
+        "stage": 4,
+        "level": 31,
+        "withinStage": 1,
+        "mechanic": "jam",
+        "name": "Sticky Jam",
+        "hint": "Match the cake stuck in jam to clean its pocket.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": 0,
+            "y": 30,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 1,
+          "fruit": 0
+        },
+        "shots": 1,
+        "reserve": false,
+        "zones": [
+          "any"
+        ],
+        "rewardCoins": 600
+      }
+    },
+    {
+      "id": "cake-32",
+      "destination": 2,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 1,
+      "recipeCoins": 3550,
+      "puzzle": {
+        "stage": 4,
+        "level": 32,
+        "withinStage": 2,
+        "mechanic": "jam",
+        "name": "Sticky Jam",
+        "hint": "Match the cake stuck in jam to clean its pocket.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": 90,
+            "y": 45,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 1,
+          "fruit": 0
+        },
+        "shots": 1,
+        "reserve": false,
+        "zones": [
+          "any"
+        ],
+        "rewardCoins": 600
+      }
+    },
+    {
+      "id": "cake-33",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 3300,
+      "puzzle": {
+        "stage": 4,
+        "level": 33,
+        "withinStage": 3,
+        "mechanic": "jam",
+        "name": "Sticky Jam",
+        "hint": "Build the current partner near its jam pocket. Keep the other pocket for later.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": -130,
+            "y": 100,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": 30,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 2,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 600
+      }
+    },
+    {
+      "id": "cake-34",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 3400,
+      "puzzle": {
+        "stage": 4,
+        "level": 34,
+        "withinStage": 4,
+        "mechanic": "jam",
+        "name": "Sticky Jam",
+        "hint": "Build the current partner near its jam pocket. Keep the other pocket for later.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": 130,
+            "y": 100,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -135,
+            "y": 30,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 2,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 600
+      }
+    },
+    {
+      "id": "cake-35",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        1,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 3450,
+      "puzzle": {
+        "stage": 4,
+        "level": 35,
+        "withinStage": 5,
+        "mechanic": "jam",
+        "name": "Sticky Jam",
+        "hint": "Build the current partner near its jam pocket. Keep the other pocket for later.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -130,
+            "y": 100,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": -15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": 30,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 2,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 600
+      }
+    },
+    {
+      "id": "cake-36",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        1,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 4350,
+      "puzzle": {
+        "stage": 4,
+        "level": 36,
+        "withinStage": 6,
+        "mechanic": "jam",
+        "name": "Sticky Jam",
+        "hint": "Build the current partner near its jam pocket. Keep the other pocket for later.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": 130,
+            "y": 100,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": -15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -135,
+            "y": 30,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 2,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 600
+      }
+    },
+    {
+      "id": "cake-37",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 5950,
+      "puzzle": {
+        "stage": 4,
+        "level": 37,
+        "withinStage": 7,
+        "mechanic": "jam",
+        "name": "Sticky Jam",
+        "hint": "Use the coating lesson and the Hold dish. Clean the jam in ticket order.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -91,
+            "y": 130,
+            "status": "ice",
+            "layers": 2,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": -85,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 135,
+            "y": 110,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 2,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 600
+      }
+    },
+    {
+      "id": "cake-38",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 6100,
+      "puzzle": {
+        "stage": 4,
+        "level": 38,
+        "withinStage": 8,
+        "mechanic": "jam",
+        "name": "Sticky Jam",
+        "hint": "Use the coating lesson and the Hold dish. Clean the jam in ticket order.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": 91,
+            "y": 130,
+            "status": "shell",
+            "layers": 2,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -135,
+            "y": -85,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -135,
+            "y": 110,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 1,
+          "jam": 2,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 600
+      }
+    },
+    {
+      "id": "cake-39",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 5,
+      "recipeCoins": 4900,
+      "puzzle": {
+        "stage": 4,
+        "level": 39,
+        "withinStage": 9,
+        "mechanic": "jam",
+        "name": "Sticky Jam",
+        "hint": "Use the coating lesson and the Hold dish. Clean the jam in ticket order.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": -91,
+            "y": 130,
+            "status": "ice",
+            "layers": 3,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": -85,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 135,
+            "y": 110,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 2,
+          "fruit": 0
+        },
+        "shots": 5,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 600
+      }
+    },
+    {
+      "id": "cake-40",
+      "destination": 2,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 5,
+      "recipeCoins": 6250,
+      "puzzle": {
+        "stage": 4,
+        "level": 40,
+        "withinStage": 10,
+        "mechanic": "jam",
+        "name": "Sticky Jam",
+        "hint": "Use the coating lesson and the Hold dish. Clean the jam in ticket order.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": 91,
+            "y": 130,
+            "status": "shell",
+            "layers": 3,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -135,
+            "y": -85,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -135,
+            "y": 110,
+            "status": "jam",
+            "layers": 1,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 1,
+          "jam": 2,
+          "fruit": 0
+        },
+        "shots": 5,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 600
+      }
+    },
+    {
+      "id": "cake-41",
+      "destination": 3,
+      "spawnSequence": [
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 5150,
+      "puzzle": {
+        "stage": 5,
+        "level": 41,
+        "withinStage": 1,
+        "mechanic": "split",
+        "name": "Split Tray",
+        "hint": "Keep each pair on the correct side.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": -105,
+            "y": 30,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 105,
+            "y": 30,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 1000
+      }
+    },
+    {
+      "id": "cake-42",
+      "destination": 3,
+      "spawnSequence": [
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 4850,
+      "puzzle": {
+        "stage": 5,
+        "level": 42,
+        "withinStage": 2,
+        "mechanic": "split",
+        "name": "Split Tray",
+        "hint": "Keep each pair on the correct side.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": -115,
+            "y": 40,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 115,
+            "y": 40,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 1000
+      }
+    },
+    {
+      "id": "cake-43",
+      "destination": 3,
+      "spawnSequence": [
+        0,
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 4900,
+      "puzzle": {
+        "stage": 5,
+        "level": 43,
+        "withinStage": 3,
+        "mechanic": "split",
+        "name": "Split Tray",
+        "hint": "Prepare your partner on the order's side.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": -120,
+            "y": 130,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 30,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 1000
+      }
+    },
+    {
+      "id": "cake-44",
+      "destination": 3,
+      "spawnSequence": [
+        0,
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 7600,
+      "puzzle": {
+        "stage": 5,
+        "level": 44,
+        "withinStage": 4,
+        "mechanic": "split",
+        "name": "Split Tray",
+        "hint": "Prepare your partner on the order's side.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": 120,
+            "y": 130,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 30,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "right",
+          "left"
+        ],
+        "rewardCoins": 1000
+      }
+    },
+    {
+      "id": "cake-45",
+      "destination": 3,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 7350,
+      "puzzle": {
+        "stage": 5,
+        "level": 45,
+        "withinStage": 5,
+        "mechanic": "split",
+        "name": "Split Tray",
+        "hint": "Build the small pair first. The final merge belongs on the pictured side.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -120,
+            "y": 130,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 30,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 1000
+      }
+    },
+    {
+      "id": "cake-46",
+      "destination": 3,
+      "spawnSequence": [
+        1,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 6750,
+      "puzzle": {
+        "stage": 5,
+        "level": 46,
+        "withinStage": 6,
+        "mechanic": "split",
+        "name": "Split Tray",
+        "hint": "Choose the partner that grows the current order. Keep the other pair for later.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": 120,
+            "y": 130,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 120,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -130,
+            "y": 45,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "right",
+          "left"
+        ],
+        "rewardCoins": 1000
+      }
+    },
+    {
+      "id": "cake-47",
+      "destination": 3,
+      "spawnSequence": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 7500,
+      "puzzle": {
+        "stage": 5,
+        "level": 47,
+        "withinStage": 7,
+        "mechanic": "split",
+        "name": "Split Tray",
+        "hint": "Plan all three orders. Hold the later ingredient while building the larger cake.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": -120,
+            "y": 130,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -120,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 130,
+            "y": 110,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "left",
+          "right",
+          "right"
+        ],
+        "rewardCoins": 1000
+      }
+    },
+    {
+      "id": "cake-48",
+      "destination": 3,
+      "spawnSequence": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 11950,
+      "puzzle": {
+        "stage": 5,
+        "level": 48,
+        "withinStage": 8,
+        "mechanic": "split",
+        "name": "Split Tray",
+        "hint": "Plan all three orders. Hold the later ingredient while building the larger cake.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": 120,
+            "y": 130,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 120,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -130,
+            "y": 110,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "right",
+          "left",
+          "left"
+        ],
+        "rewardCoins": 1000
+      }
+    },
+    {
+      "id": "cake-49",
+      "destination": 3,
+      "spawnSequence": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 3,
+          "tip": 120
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 11150,
+      "puzzle": {
+        "stage": 5,
+        "level": 49,
+        "withinStage": 9,
+        "mechanic": "split",
+        "name": "Split Tray",
+        "hint": "Reserve the other recipe's first ingredient. Finish one side before the other.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": -120,
+            "y": 130,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -120,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 2,
+            "x": 130,
+            "y": 130,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 1000
+      }
+    },
+    {
+      "id": "cake-50",
+      "destination": 3,
+      "spawnSequence": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 3,
+          "tip": 120
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 9050,
+      "puzzle": {
+        "stage": 5,
+        "level": 50,
+        "withinStage": 10,
+        "mechanic": "split",
+        "name": "Split Tray",
+        "hint": "Build on the correct side, then thaw and finish the other recipe.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": 120,
+            "y": 130,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 120,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 2,
+            "x": -130,
+            "y": 130,
+            "status": "ice",
+            "layers": 2,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "right",
+          "left"
+        ],
+        "rewardCoins": 1000
+      }
+    },
+    {
+      "id": "cake-51",
+      "destination": 3,
+      "spawnSequence": [
+        1,
+        2
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 3,
+          "tip": 120
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 1800,
+      "puzzle": {
+        "stage": 6,
+        "level": 51,
+        "withinStage": 1,
+        "mechanic": "plates",
+        "name": "Target Plates",
+        "hint": "Make the final merge inside its pictured plate.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": -105,
+            "y": -40,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 2,
+            "x": 105,
+            "y": -40,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 1600
+      }
+    },
+    {
+      "id": "cake-52",
+      "destination": 3,
+      "spawnSequence": [
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 1800,
+      "puzzle": {
+        "stage": 6,
+        "level": 52,
+        "withinStage": 2,
+        "mechanic": "plates",
+        "name": "Target Plates",
+        "hint": "Make the final merge inside its pictured plate.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": 115,
+            "y": -40,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -115,
+            "y": -40,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "right",
+          "left"
+        ],
+        "rewardCoins": 1600
+      }
+    },
+    {
+      "id": "cake-53",
+      "destination": 3,
+      "spawnSequence": [
+        0,
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 1880,
+      "puzzle": {
+        "stage": 6,
+        "level": 53,
+        "withinStage": 3,
+        "mechanic": "plates",
+        "name": "Target Plates",
+        "hint": "Build a matching partner below the correct plate.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": -120,
+            "y": 35,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 30,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 1600
+      }
+    },
+    {
+      "id": "cake-54",
+      "destination": 3,
+      "spawnSequence": [
+        0,
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 1920,
+      "puzzle": {
+        "stage": 6,
+        "level": 54,
+        "withinStage": 4,
+        "mechanic": "plates",
+        "name": "Target Plates",
+        "hint": "Build a matching partner below the correct plate.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": 120,
+            "y": 35,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 30,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "right",
+          "left"
+        ],
+        "rewardCoins": 1600
+      }
+    },
+    {
+      "id": "cake-55",
+      "destination": 3,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 1880,
+      "puzzle": {
+        "stage": 6,
+        "level": 55,
+        "withinStage": 5,
+        "mechanic": "plates",
+        "name": "Target Plates",
+        "hint": "Build the small pair first. The final merge belongs on the pictured side.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -120,
+            "y": 35,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 30,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 1600
+      }
+    },
+    {
+      "id": "cake-56",
+      "destination": 3,
+      "spawnSequence": [
+        1,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 1920,
+      "puzzle": {
+        "stage": 6,
+        "level": 56,
+        "withinStage": 6,
+        "mechanic": "plates",
+        "name": "Target Plates",
+        "hint": "Choose the partner that grows the current order. Keep the other pair for later.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": 120,
+            "y": 35,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 120,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -130,
+            "y": 45,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "right",
+          "left"
+        ],
+        "rewardCoins": 1600
+      }
+    },
+    {
+      "id": "cake-57",
+      "destination": 3,
+      "spawnSequence": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 2000,
+      "puzzle": {
+        "stage": 6,
+        "level": 57,
+        "withinStage": 7,
+        "mechanic": "plates",
+        "name": "Target Plates",
+        "hint": "Plan all three orders. Hold the later ingredient while building the larger cake.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": -120,
+            "y": 35,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -120,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": -30,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 130,
+            "y": 80,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "left",
+          "right",
+          "right"
+        ],
+        "rewardCoins": 1600
+      }
+    },
+    {
+      "id": "cake-58",
+      "destination": 3,
+      "spawnSequence": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 5,
+          "tip": 250
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 2000,
+      "puzzle": {
+        "stage": 6,
+        "level": 58,
+        "withinStage": 8,
+        "mechanic": "plates",
+        "name": "Target Plates",
+        "hint": "Plan all three orders. Hold the later ingredient while building the larger cake.",
+        "initial": [
+          {
+            "tier": 4,
+            "x": 120,
+            "y": 35,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 2,
+            "x": 120,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": -30,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -130,
+            "y": 80,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "right",
+          "left",
+          "left"
+        ],
+        "rewardCoins": 1600
+      }
+    },
+    {
+      "id": "cake-59",
+      "destination": 3,
+      "spawnSequence": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 3,
+          "tip": 120
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 2000,
+      "puzzle": {
+        "stage": 6,
+        "level": 59,
+        "withinStage": 9,
+        "mechanic": "plates",
+        "name": "Target Plates",
+        "hint": "Reserve the other recipe's first ingredient. Finish one side before the other.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": -120,
+            "y": 35,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -120,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 2,
+            "x": 130,
+            "y": 35,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 1600
+      }
+    },
+    {
+      "id": "cake-60",
+      "destination": 3,
+      "spawnSequence": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 3,
+          "tip": 120
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 2000,
+      "puzzle": {
+        "stage": 6,
+        "level": 60,
+        "withinStage": 10,
+        "mechanic": "plates",
+        "name": "Target Plates",
+        "hint": "Build on the correct side, then thaw and finish the other recipe.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": 120,
+            "y": 35,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 120,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 2,
+            "x": -130,
+            "y": 35,
+            "status": "ice",
+            "layers": 2,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": -85,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "right",
+          "left"
+        ],
+        "rewardCoins": 1600
+      }
+    },
+    {
+      "id": "cake-61",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 2300,
+      "puzzle": {
+        "stage": 7,
+        "level": 61,
+        "withinStage": 1,
+        "mechanic": "gates",
+        "name": "Oven Gates",
+        "hint": "The open oven side changes after each turn.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": -105,
+            "y": 30,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 105,
+            "y": 30,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 2200
+      }
+    },
+    {
+      "id": "cake-62",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 2300,
+      "puzzle": {
+        "stage": 7,
+        "level": 62,
+        "withinStage": 2,
+        "mechanic": "gates",
+        "name": "Oven Gates",
+        "hint": "The open oven side changes after each turn.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": -115,
+            "y": 40,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 115,
+            "y": 40,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 2200
+      }
+    },
+    {
+      "id": "cake-63",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 2350,
+      "puzzle": {
+        "stage": 7,
+        "level": 63,
+        "withinStage": 3,
+        "mechanic": "gates",
+        "name": "Oven Gates",
+        "hint": "The first order is behind the closed door. Prepare the open side, then return.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": 120,
+            "y": 30,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "right",
+          "left"
+        ],
+        "rewardCoins": 2200
+      }
+    },
+    {
+      "id": "cake-64",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 2350,
+      "puzzle": {
+        "stage": 7,
+        "level": 64,
+        "withinStage": 4,
+        "mechanic": "gates",
+        "name": "Oven Gates",
+        "hint": "The first order is behind the closed door. Prepare the open side, then return.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": 120,
+            "y": 80,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "right",
+          "left"
+        ],
+        "rewardCoins": 2200
+      }
+    },
+    {
+      "id": "cake-65",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 2400,
+      "puzzle": {
+        "stage": 7,
+        "level": 65,
+        "withinStage": 5,
+        "mechanic": "gates",
+        "name": "Oven Gates",
+        "hint": "Use each open door to build a partner. Finish the left recipe before the right.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -130,
+            "y": 145,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 0,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 130,
+            "y": 40,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 2200
+      }
+    },
+    {
+      "id": "cake-66",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 3,
+          "tip": 120
+        }
+      ],
+      "goldDrops": 5,
+      "recipeCoins": 2440,
+      "puzzle": {
+        "stage": 7,
+        "level": 66,
+        "withinStage": 6,
+        "mechanic": "gates",
+        "name": "Oven Gates",
+        "hint": "The right order comes first. Prepare the longer left chain while its door is open.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -130,
+            "y": 100,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 2,
+            "x": 130,
+            "y": 145,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 0,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 5,
+        "reserve": false,
+        "zones": [
+          "right",
+          "left"
+        ],
+        "rewardCoins": 2200
+      }
+    },
+    {
+      "id": "cake-67",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 3,
+          "tip": 120
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 2460,
+      "puzzle": {
+        "stage": 7,
+        "level": 67,
+        "withinStage": 7,
+        "mechanic": "gates",
+        "name": "Oven Gates",
+        "hint": "Prepare both recipes while the doors alternate. The left order is served first.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -130,
+            "y": 145,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 0,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 2,
+            "x": 130,
+            "y": 145,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 0,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 2200
+      }
+    },
+    {
+      "id": "cake-68",
+      "destination": 4,
+      "spawnSequence": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 4,
+          "tip": 180
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 2560,
+      "puzzle": {
+        "stage": 7,
+        "level": 68,
+        "withinStage": 8,
+        "mechanic": "gates",
+        "name": "Oven Gates",
+        "hint": "Grow the left recipe while warming the frozen right support through its open door.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": -130,
+            "y": 145,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -130,
+            "y": 0,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 3,
+            "x": 130,
+            "y": 130,
+            "status": "ice",
+            "layers": 2,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 2200
+      }
+    },
+    {
+      "id": "cake-69",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 4,
+          "tip": 180
+        }
+      ],
+      "goldDrops": 6,
+      "recipeCoins": 2560,
+      "puzzle": {
+        "stage": 7,
+        "level": 69,
+        "withinStage": 9,
+        "mechanic": "gates",
+        "name": "Oven Gates",
+        "hint": "Build both chains a step at a time through the open door. Keep the order sequence.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": -130,
+            "y": 145,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 0,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 3,
+            "x": 130,
+            "y": 145,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 0,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 6,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 2200
+      }
+    },
+    {
+      "id": "cake-70",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 4,
+          "tip": 180
+        }
+      ],
+      "goldDrops": 7,
+      "recipeCoins": 2560,
+      "puzzle": {
+        "stage": 7,
+        "level": 70,
+        "withinStage": 10,
+        "mechanic": "gates",
+        "name": "Oven Gates",
+        "hint": "Prepare the left chain, thaw the right through three layers, then finish the left order.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": -130,
+            "y": 100,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 3,
+            "x": 130,
+            "y": 130,
+            "status": "ice",
+            "layers": 3,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 7,
+        "reserve": false,
+        "zones": [
+          "right",
+          "left"
+        ],
+        "rewardCoins": 2200
+      }
+    },
+    {
+      "id": "cake-71",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 3100,
+      "puzzle": {
+        "stage": 8,
+        "level": 71,
+        "withinStage": 1,
+        "mechanic": "conveyor",
+        "name": "Conveyor Counter",
+        "hint": "After each turn the belt moves one step.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": -105,
+            "y": 30,
+            "fruit": false,
+            "belt": true
+          },
+          {
+            "tier": 0,
+            "x": 105,
+            "y": 30,
+            "fruit": false,
+            "belt": true
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 3000
+      }
+    },
+    {
+      "id": "cake-72",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 3100,
+      "puzzle": {
+        "stage": 8,
+        "level": 72,
+        "withinStage": 2,
+        "mechanic": "conveyor",
+        "name": "Conveyor Counter",
+        "hint": "After each turn the belt moves one step.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": -115,
+            "y": 40,
+            "fruit": false,
+            "belt": true
+          },
+          {
+            "tier": 0,
+            "x": 115,
+            "y": 40,
+            "fruit": false,
+            "belt": true
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 3000
+      }
+    },
+    {
+      "id": "cake-73",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 3150,
+      "puzzle": {
+        "stage": 8,
+        "level": 73,
+        "withinStage": 3,
+        "mechanic": "conveyor",
+        "name": "Conveyor Counter",
+        "hint": "Park an ingredient beside the parent to pause the belt. Build its matching partner.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": -145,
+            "y": 100,
+            "fruit": false,
+            "belt": true
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [
+          "any"
+        ],
+        "rewardCoins": 3000
+      }
+    },
+    {
+      "id": "cake-74",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 3,
+          "tip": 120
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 3200,
+      "puzzle": {
+        "stage": 8,
+        "level": 74,
+        "withinStage": 4,
+        "mechanic": "conveyor",
+        "name": "Conveyor Counter",
+        "hint": "Pause the current parent with a cake. Watch where the later parent moves.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": -140,
+            "y": 100,
+            "fruit": false,
+            "belt": true
+          },
+          {
+            "tier": 2,
+            "x": -10,
+            "y": 150,
+            "fruit": false,
+            "belt": true
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 3000
+      }
+    },
+    {
+      "id": "cake-75",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        1,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 3200,
+      "puzzle": {
+        "stage": 8,
+        "level": 75,
+        "withinStage": 5,
+        "mechanic": "conveyor",
+        "name": "Conveyor Counter",
+        "hint": "Build the left chain while the later cake moves toward its right-side order.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -140,
+            "y": 100,
+            "fruit": false,
+            "belt": true
+          },
+          {
+            "tier": 0,
+            "x": -140,
+            "y": -15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -10,
+            "y": 30,
+            "fruit": false,
+            "belt": true
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 3000
+      }
+    },
+    {
+      "id": "cake-76",
+      "destination": 4,
+      "spawnSequence": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 3,
+          "tip": 120
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 3240,
+      "puzzle": {
+        "stage": 8,
+        "level": 76,
+        "withinStage": 6,
+        "mechanic": "conveyor",
+        "name": "Conveyor Counter",
+        "hint": "Build two partners. Track which side each parent will reach before its order.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -160,
+            "y": 100,
+            "fruit": false,
+            "belt": true
+          },
+          {
+            "tier": 0,
+            "x": -160,
+            "y": -15,
+            "fruit": false,
+            "belt": true
+          },
+          {
+            "tier": 2,
+            "x": -40,
+            "y": 200,
+            "fruit": false,
+            "belt": true
+          },
+          {
+            "tier": 0,
+            "x": -40,
+            "y": 85,
+            "fruit": false,
+            "belt": true
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": false,
+        "zones": [
+          "left",
+          "right"
+        ],
+        "rewardCoins": 3000
+      }
+    },
+    {
+      "id": "cake-77",
+      "destination": 4,
+      "spawnSequence": [
+        1,
+        2,
+        2
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 3,
+          "tip": 120
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 3300,
+      "puzzle": {
+        "stage": 8,
+        "level": 77,
+        "withinStage": 7,
+        "mechanic": "conveyor",
+        "name": "Conveyor Counter",
+        "hint": "Reserve the later ingredient and build the large parent while controlling the belt.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": -105,
+            "y": 100,
+            "fruit": false,
+            "belt": true
+          },
+          {
+            "tier": 1,
+            "x": -105,
+            "y": -15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 2,
+            "x": 110,
+            "y": 30,
+            "fruit": false,
+            "belt": true
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 3000
+      }
+    },
+    {
+      "id": "cake-78",
+      "destination": 4,
+      "spawnSequence": [
+        2,
+        1,
+        2
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 3,
+          "tip": 120
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 3300,
+      "puzzle": {
+        "stage": 8,
+        "level": 78,
+        "withinStage": 8,
+        "mechanic": "conveyor",
+        "name": "Conveyor Counter",
+        "hint": "Reserve the later ingredient and build the large parent while controlling the belt.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": 105,
+            "y": 100,
+            "fruit": false,
+            "belt": true
+          },
+          {
+            "tier": 1,
+            "x": 105,
+            "y": -15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 2,
+            "x": -110,
+            "y": 30,
+            "fruit": false,
+            "belt": true
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 3000
+      }
+    },
+    {
+      "id": "cake-79",
+      "destination": 4,
+      "spawnSequence": [
+        2,
+        3,
+        3
+      ],
+      "orders": [
+        {
+          "tier": 5,
+          "tip": 250
+        },
+        {
+          "tier": 4,
+          "tip": 180
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 3430,
+      "puzzle": {
+        "stage": 8,
+        "level": 79,
+        "withinStage": 9,
+        "mechanic": "conveyor",
+        "name": "Conveyor Counter",
+        "hint": "Reserve the later ingredient and build the large parent while controlling the belt.",
+        "initial": [
+          {
+            "tier": 4,
+            "x": -105,
+            "y": 100,
+            "fruit": false,
+            "belt": true
+          },
+          {
+            "tier": 2,
+            "x": -105,
+            "y": -15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 3,
+            "x": 110,
+            "y": 30,
+            "fruit": false,
+            "belt": true
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 3000
+      }
+    },
+    {
+      "id": "cake-80",
+      "destination": 4,
+      "spawnSequence": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "orders": [
+        {
+          "tier": 6,
+          "tip": 350
+        },
+        {
+          "tier": 5,
+          "tip": 250
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 3900,
+      "puzzle": {
+        "stage": 8,
+        "level": 80,
+        "withinStage": 10,
+        "mechanic": "conveyor",
+        "name": "Conveyor Counter",
+        "hint": "Build the larger recipe while its later parent travels. Keep room for both chains.",
+        "initial": [
+          {
+            "tier": 5,
+            "x": 105,
+            "y": 100,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 4,
+            "x": -110,
+            "y": 30,
+            "fruit": false,
+            "belt": true
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 3000
+      }
+    },
+    {
+      "id": "cake-81",
+      "destination": 5,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 200
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 4000,
+      "puzzle": {
+        "stage": 9,
+        "level": 81,
+        "withinStage": 1,
+        "mechanic": "cookies",
+        "name": "Cookie Shapes",
+        "hint": "Choose, rotate, tap to preview, then press Place.",
+        "initial": [],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [],
+        "cookie": {
+          "width": 4,
+          "height": 4,
+          "filled": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "shapes": [
+            {
+              "id": "cookie-0",
+              "cells": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-1",
+              "cells": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "tone": 1
+            }
+          ]
+        },
+        "rewardCoins": 4000
+      }
+    },
+    {
+      "id": "cake-82",
+      "destination": 5,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 200
+        }
+      ],
+      "goldDrops": 2,
+      "recipeCoins": 4000,
+      "puzzle": {
+        "stage": 9,
+        "level": 82,
+        "withinStage": 2,
+        "mechanic": "cookies",
+        "name": "Cookie Shapes",
+        "hint": "Choose, rotate, tap to preview, then press Place.",
+        "initial": [],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 2,
+        "reserve": false,
+        "zones": [],
+        "cookie": {
+          "width": 4,
+          "height": 4,
+          "filled": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "shapes": [
+            {
+              "id": "cookie-0",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-1",
+              "cells": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "tone": 1
+            }
+          ]
+        },
+        "rewardCoins": 4000
+      }
+    },
+    {
+      "id": "cake-83",
+      "destination": 5,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 200
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 4000,
+      "puzzle": {
+        "stage": 9,
+        "level": 83,
+        "withinStage": 3,
+        "mechanic": "cookies",
+        "name": "Cookie Shapes",
+        "hint": "Choose, rotate, tap to preview, then press Place.",
+        "initial": [],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [],
+        "cookie": {
+          "width": 4,
+          "height": 4,
+          "filled": [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "shapes": [
+            {
+              "id": "cookie-0",
+              "cells": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-1",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-2",
+              "cells": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "tone": 0
+            }
+          ]
+        },
+        "rewardCoins": 4000
+      }
+    },
+    {
+      "id": "cake-84",
+      "destination": 5,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 200
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 4000,
+      "puzzle": {
+        "stage": 9,
+        "level": 84,
+        "withinStage": 4,
+        "mechanic": "cookies",
+        "name": "Cookie Shapes",
+        "hint": "Choose, rotate, tap to preview, then press Place.",
+        "initial": [],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [],
+        "cookie": {
+          "width": 5,
+          "height": 4,
+          "filled": [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "shapes": [
+            {
+              "id": "cookie-0",
+              "cells": [
+                [
+                  2,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-1",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-2",
+              "cells": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "tone": 0
+            }
+          ]
+        },
+        "rewardCoins": 4000
+      }
+    },
+    {
+      "id": "cake-85",
+      "destination": 5,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 200
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 4000,
+      "puzzle": {
+        "stage": 9,
+        "level": 85,
+        "withinStage": 5,
+        "mechanic": "cookies",
+        "name": "Cookie Shapes",
+        "hint": "Choose, rotate, tap to preview, then press Place.",
+        "initial": [],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": false,
+        "zones": [],
+        "cookie": {
+          "width": 5,
+          "height": 4,
+          "filled": [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "shapes": [
+            {
+              "id": "cookie-0",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  0
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-1",
+              "cells": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-2",
+              "cells": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-3",
+              "cells": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ]
+              ],
+              "tone": 1
+            }
+          ]
+        },
+        "rewardCoins": 4000
+      }
+    },
+    {
+      "id": "cake-86",
+      "destination": 5,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 200
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 4000,
+      "puzzle": {
+        "stage": 9,
+        "level": 86,
+        "withinStage": 6,
+        "mechanic": "cookies",
+        "name": "Cookie Shapes",
+        "hint": "Choose, rotate, tap to preview, then press Place.",
+        "initial": [],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 4,
+        "reserve": false,
+        "zones": [],
+        "cookie": {
+          "width": 5,
+          "height": 5,
+          "filled": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "shapes": [
+            {
+              "id": "cookie-0",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-1",
+              "cells": [
+                [
+                  2,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-2",
+              "cells": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-3",
+              "cells": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "tone": 1
+            }
+          ]
+        },
+        "rewardCoins": 4000
+      }
+    },
+    {
+      "id": "cake-87",
+      "destination": 5,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 200
+        }
+      ],
+      "goldDrops": 5,
+      "recipeCoins": 4000,
+      "puzzle": {
+        "stage": 9,
+        "level": 87,
+        "withinStage": 7,
+        "mechanic": "cookies",
+        "name": "Cookie Shapes",
+        "hint": "Choose, rotate, tap to preview, then press Place.",
+        "initial": [],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 5,
+        "reserve": false,
+        "zones": [],
+        "cookie": {
+          "width": 5,
+          "height": 5,
+          "filled": [
+            [
+              0,
+              4
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "shapes": [
+            {
+              "id": "cookie-0",
+              "cells": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-1",
+              "cells": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-2",
+              "cells": [
+                [
+                  2,
+                  0
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  2
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-3",
+              "cells": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-4",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "tone": 0
+            }
+          ]
+        },
+        "rewardCoins": 4000
+      }
+    },
+    {
+      "id": "cake-88",
+      "destination": 5,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 200
+        }
+      ],
+      "goldDrops": 5,
+      "recipeCoins": 4000,
+      "puzzle": {
+        "stage": 9,
+        "level": 88,
+        "withinStage": 8,
+        "mechanic": "cookies",
+        "name": "Cookie Shapes",
+        "hint": "Choose, rotate, tap to preview, then press Place.",
+        "initial": [],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 5,
+        "reserve": false,
+        "zones": [],
+        "cookie": {
+          "width": 5,
+          "height": 5,
+          "filled": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          "shapes": [
+            {
+              "id": "cookie-0",
+              "cells": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-1",
+              "cells": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-2",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  3,
+                  0
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-3",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-4",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "tone": 0
+            }
+          ]
+        },
+        "rewardCoins": 4000
+      }
+    },
+    {
+      "id": "cake-89",
+      "destination": 5,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 200
+        }
+      ],
+      "goldDrops": 8,
+      "recipeCoins": 4000,
+      "puzzle": {
+        "stage": 9,
+        "level": 89,
+        "withinStage": 9,
+        "mechanic": "cookies",
+        "name": "Cookie Shapes",
+        "hint": "Choose, rotate, tap to preview, then press Place.",
+        "initial": [],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 8,
+        "reserve": false,
+        "zones": [],
+        "cookie": {
+          "width": 5,
+          "height": 5,
+          "filled": [],
+          "shapes": [
+            {
+              "id": "cookie-0",
+              "cells": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-1",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-2",
+              "cells": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  0
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-3",
+              "cells": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  0
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-4",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-5",
+              "cells": [
+                [
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-6",
+              "cells": [
+                [
+                  0,
+                  0
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-7",
+              "cells": [
+                [
+                  0,
+                  0
+                ]
+              ],
+              "tone": 1
+            }
+          ]
+        },
+        "rewardCoins": 4000
+      }
+    },
+    {
+      "id": "cake-90",
+      "destination": 5,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 200
+        }
+      ],
+      "goldDrops": 9,
+      "recipeCoins": 4000,
+      "puzzle": {
+        "stage": 9,
+        "level": 90,
+        "withinStage": 10,
+        "mechanic": "cookies",
+        "name": "Cookie Shapes",
+        "hint": "Choose, rotate, tap to preview, then press Place.",
+        "initial": [],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 0
+        },
+        "shots": 9,
+        "reserve": false,
+        "zones": [],
+        "cookie": {
+          "width": 5,
+          "height": 5,
+          "filled": [],
+          "shapes": [
+            {
+              "id": "cookie-0",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  1
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-1",
+              "cells": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  0
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-2",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-3",
+              "cells": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-4",
+              "cells": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-5",
+              "cells": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-6",
+              "cells": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "tone": 0
+            },
+            {
+              "id": "cookie-7",
+              "cells": [
+                [
+                  0,
+                  0
+                ]
+              ],
+              "tone": 1
+            },
+            {
+              "id": "cookie-8",
+              "cells": [
+                [
+                  0,
+                  0
+                ]
+              ],
+              "tone": 0
+            }
+          ]
+        },
+        "rewardCoins": 4000
+      }
+    },
+    {
+      "id": "cake-91",
+      "destination": 5,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 1,
+      "recipeCoins": 5050,
+      "puzzle": {
+        "stage": 10,
+        "level": 91,
+        "withinStage": 1,
+        "mechanic": "rescue",
+        "name": "Strawberry Rescue",
+        "hint": "Serve the supporting cakes to catch the strawberries.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": 0,
+            "y": 30,
+            "fruit": true,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 1
+        },
+        "shots": 1,
+        "reserve": false,
+        "zones": [
+          "any"
+        ],
+        "rewardCoins": 5000
+      }
+    },
+    {
+      "id": "cake-92",
+      "destination": 5,
+      "spawnSequence": [
+        0
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 1,
+      "recipeCoins": 5050,
+      "puzzle": {
+        "stage": 10,
+        "level": 92,
+        "withinStage": 2,
+        "mechanic": "rescue",
+        "name": "Strawberry Rescue",
+        "hint": "Serve the supporting cakes to catch the strawberries.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": 90,
+            "y": 45,
+            "fruit": true,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 1
+        },
+        "shots": 1,
+        "reserve": false,
+        "zones": [
+          "any"
+        ],
+        "rewardCoins": 5000
+      }
+    },
+    {
+      "id": "cake-93",
+      "destination": 5,
+      "spawnSequence": [
+        0,
+        0,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 5130,
+      "puzzle": {
+        "stage": 10,
+        "level": 93,
+        "withinStage": 3,
+        "mechanic": "rescue",
+        "name": "Strawberry Rescue",
+        "hint": "Build a cocoa partner under the first support. Catch its strawberry before the next order.",
+        "initial": [
+          {
+            "tier": 1,
+            "x": -120,
+            "y": 40,
+            "fruit": true,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": 35,
+            "fruit": true,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 2
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 5000
+      }
+    },
+    {
+      "id": "cake-94",
+      "destination": 5,
+      "spawnSequence": [
+        0,
+        1,
+        0
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 5170,
+      "puzzle": {
+        "stage": 10,
+        "level": 94,
+        "withinStage": 4,
+        "mechanic": "rescue",
+        "name": "Strawberry Rescue",
+        "hint": "Thaw the first support before using the later vanilla pair.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -120,
+            "y": 130,
+            "status": "ice",
+            "layers": 2,
+            "fruit": true,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": 30,
+            "fruit": true,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 2
+        },
+        "shots": 3,
+        "reserve": false,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 5000
+      }
+    },
+    {
+      "id": "cake-95",
+      "destination": 5,
+      "spawnSequence": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 3,
+          "tip": 120
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 5250,
+      "puzzle": {
+        "stage": 10,
+        "level": 95,
+        "withinStage": 5,
+        "mechanic": "rescue",
+        "name": "Strawberry Rescue",
+        "hint": "Hold the later ingredient. Open the frozen support and catch each strawberry in order.",
+        "initial": [
+          {
+            "tier": 2,
+            "x": -120,
+            "y": 130,
+            "status": "ice",
+            "layers": 2,
+            "fruit": true,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": -130,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": -85,
+            "fruit": true,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 135,
+            "y": 55,
+            "fruit": true,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 3
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 5000
+      }
+    },
+    {
+      "id": "cake-96",
+      "destination": 5,
+      "spawnSequence": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "orders": [
+        {
+          "tier": 4,
+          "tip": 180
+        },
+        {
+          "tier": 3,
+          "tip": 120
+        }
+      ],
+      "goldDrops": 4,
+      "recipeCoins": 5360,
+      "puzzle": {
+        "stage": 10,
+        "level": 96,
+        "withinStage": 6,
+        "mechanic": "rescue",
+        "name": "Strawberry Rescue",
+        "hint": "Grow the left support, then thaw the right. Keep later ingredients in Hold.",
+        "initial": [
+          {
+            "tier": 3,
+            "x": -110,
+            "y": 140,
+            "fruit": true,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": -130,
+            "y": 0,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 2,
+            "x": 100,
+            "y": 130,
+            "status": "ice",
+            "layers": 2,
+            "fruit": true,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": 15,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 1,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 2
+        },
+        "shots": 4,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 5000
+      }
+    },
+    {
+      "id": "cake-97",
+      "destination": 5,
+      "spawnSequence": [
+        2,
+        0,
+        3
+      ],
+      "orders": [
+        {
+          "tier": 5,
+          "tip": 250
+        },
+        {
+          "tier": 1,
+          "tip": 50
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 5360,
+      "puzzle": {
+        "stage": 10,
+        "level": 97,
+        "withinStage": 7,
+        "mechanic": "rescue",
+        "name": "Strawberry Rescue",
+        "hint": "Build the bigger support without using the later vanilla pair.",
+        "initial": [
+          {
+            "tier": 4,
+            "x": -120,
+            "y": 30,
+            "fruit": true,
+            "belt": false
+          },
+          {
+            "tier": 2,
+            "x": -130,
+            "y": -100,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 0,
+            "x": 135,
+            "y": 35,
+            "fruit": true,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 2
+        },
+        "shots": 3,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 5000
+      }
+    },
+    {
+      "id": "cake-98",
+      "destination": 5,
+      "spawnSequence": [
+        3,
+        1,
+        4
+      ],
+      "orders": [
+        {
+          "tier": 6,
+          "tip": 350
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 5730,
+      "puzzle": {
+        "stage": 10,
+        "level": 98,
+        "withinStage": 8,
+        "mechanic": "rescue",
+        "name": "Strawberry Rescue",
+        "hint": "Reserve the small recipe. Leave room to grow a Cherry Gateau under the strawberry.",
+        "initial": [
+          {
+            "tier": 5,
+            "x": -115,
+            "y": 0,
+            "fruit": true,
+            "belt": false
+          },
+          {
+            "tier": 3,
+            "x": -140,
+            "y": -130,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 135,
+            "y": 40,
+            "fruit": true,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 2
+        },
+        "shots": 3,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 5000
+      }
+    },
+    {
+      "id": "cake-99",
+      "destination": 5,
+      "spawnSequence": [
+        4,
+        1,
+        5
+      ],
+      "orders": [
+        {
+          "tier": 7,
+          "tip": 500
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        }
+      ],
+      "goldDrops": 3,
+      "recipeCoins": 6380,
+      "puzzle": {
+        "stage": 10,
+        "level": 99,
+        "withinStage": 9,
+        "mechanic": "rescue",
+        "name": "Strawberry Rescue",
+        "hint": "Clear a safe space for the larger cake. Save the smaller pair for its own ticket.",
+        "initial": [
+          {
+            "tier": 6,
+            "x": -130,
+            "y": 0,
+            "fruit": true,
+            "belt": false
+          },
+          {
+            "tier": 4,
+            "x": -130,
+            "y": -130,
+            "fruit": false,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 140,
+            "y": 35,
+            "fruit": true,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 2
+        },
+        "shots": 3,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any"
+        ],
+        "rewardCoins": 5000
+      }
+    },
+    {
+      "id": "cake-100",
+      "destination": 5,
+      "spawnSequence": [
+        0,
+        5,
+        0,
+        0,
+        6,
+        7,
+        8
+      ],
+      "orders": [
+        {
+          "tier": 1,
+          "tip": 50
+        },
+        {
+          "tier": 2,
+          "tip": 80
+        },
+        {
+          "tier": 9,
+          "tip": 600
+        }
+      ],
+      "goldDrops": 7,
+      "recipeCoins": 7530,
+      "puzzle": {
+        "stage": 10,
+        "level": 100,
+        "withinStage": 10,
+        "mechanic": "rescue",
+        "name": "Strawberry Rescue",
+        "hint": "Build the small partner and catch both strawberries. Hold or prepare the festival ingredients.",
+        "initial": [
+          {
+            "tier": 0,
+            "x": -145,
+            "y": 30,
+            "fruit": true,
+            "belt": false
+          },
+          {
+            "tier": 1,
+            "x": 145,
+            "y": 30,
+            "fruit": true,
+            "belt": false
+          },
+          {
+            "tier": 5,
+            "x": 0,
+            "y": 50,
+            "fruit": false,
+            "belt": false
+          }
+        ],
+        "goals": {
+          "thaw": 0,
+          "shells": 0,
+          "jam": 0,
+          "fruit": 2
+        },
+        "shots": 7,
+        "reserve": true,
+        "zones": [
+          "any",
+          "any",
+          "any"
+        ],
+        "rewardCoins": 5000
+      }
+    }
+  ]
+}
